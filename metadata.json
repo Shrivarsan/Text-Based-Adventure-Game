@@ -1,0 +1,8 @@
+{
+  "name": "The Sunken Reliquary",
+  "description": "An interactive dark fantasy AI text adventure starring sellsword Kessa Vane as she explores an ancient submerged dungeon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
